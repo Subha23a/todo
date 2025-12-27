@@ -1,0 +1,39 @@
+body {
+  transition: background-color 0.3s, color 0.3s;
+  
+}
+
+.card {
+  border-radius: 14px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 14px 35px rgba(0, 0, 0, 0.12);
+}
+
+h2 {
+  font-weight: 700;
+}
+
+input::placeholder {
+  font-size: 0.9rem;
+}
+
+.btn {
+  border-radius: 10px;
+}
+
+.bg-dark {
+  background: linear-gradient(135deg, #1f2933, #111827) !important;
+}
+
+.bg-light {
+  background: linear-gradient(135deg, #f8fafc, #e5e7eb) !important;
+}
+
+.border-success {
+  border-left: 5px solid #198754 !important;
+}

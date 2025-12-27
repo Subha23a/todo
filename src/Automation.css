@@ -1,0 +1,27 @@
+
+  .automation-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    background-color: #f2f2f2;
+  }
+
+  .automation-title {
+    font-size: 48px;
+    margin-bottom: 32px;
+    color: #333;
+  }
+
+  .automation-image {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 32px;
+  }
+
+  .automation-image img {
+    max-width: 100%;
+    height: auto;
+  }
